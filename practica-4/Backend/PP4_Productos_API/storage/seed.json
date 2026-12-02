@@ -1,0 +1,20 @@
+{
+  "next_id": 4,
+  "items": [
+    {
+      "id": 1,
+      "nombre": "Papeleria",
+      "descripcion": "Material de oficina"
+    },
+    {
+      "id": 2,
+      "nombre": "Tecnologia",
+      "descripcion": "Equipo y accesorios"
+    },
+    {
+      "id": 3,
+      "nombre": "Limpieza",
+      "descripcion": "Insumos de mantenimiento"
+    }
+  ]
+}

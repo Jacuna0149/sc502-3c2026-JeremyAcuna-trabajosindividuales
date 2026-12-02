@@ -1,0 +1,4 @@
+Require local
+Options -Indexes
+AcceptPathInfo On
+CGIPassAuth On
